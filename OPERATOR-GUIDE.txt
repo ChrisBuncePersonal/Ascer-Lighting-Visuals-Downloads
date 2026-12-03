@@ -1,0 +1,49 @@
+ASCER VENUE OPERATOR GUIDE
+Applies to Ascer Lighting & Visuals 0.1.8
+
+BEFORE THE EVENT
+
+1. Open the venue's saved project, or create a new project for a new rig.
+2. In Lighting > Fixtures + groups, match each device's model, DMX mode and
+   address to the patch. Put fixtures that should act together into groups.
+3. Use Lighting > Venue room to place and aim fixtures as mounted. In
+   Lighting > Venue presets, build or refresh the looks for the current rig
+   and preview the song phrases, families and variants.
+4. Select the timing source and verify the track or audio level in Perform.
+   With decks, test play, pause and switching the timing master. With audio
+   alone, confirm that the input level and beat reaction are stable.
+5. In Setup > Lighting output, check the interface or Art-Net destination.
+   Leave output disabled while changing addresses or wiring. Preview first,
+   then enable output and test a single fixture before running the full rig.
+
+DURING THE EVENT
+
+Use Perform to monitor the master track, audio and lighting preview. Use
+Blackout to darken the lighting output when needed. White hit and Chase are
+momentary controls. Colour hold keeps the chosen palette across tracks until
+released. Use any venue-approved laser or strobe controls within the venue's
+operating procedures.
+
+For video, add the venue's media in Video and check the preview before sending
+it to the display. Enable the video engine in Setup when required. Check the
+selected display separately before a show, especially after reconnecting it.
+
+QUICK FAULT CHECKS
+
+Preview moves but the rig stays dark
+  Confirm hardware output is enabled. Recheck the interface protocol or
+  Art-Net address and universe. Match the patched address and channel mode
+  against the fixture display. Test one fixture at low intensity.
+
+Wrong colours or movement on one fixture
+  Check the selected mode and DMX start address. Inspect the channel map and
+  verify how the fixture is mounted and aimed in Venue room.
+
+No track or beat response
+  Check the input shown in Perform. Confirm the player or bridge connection,
+  or play audio through the input selected in Setup and check its level.
+
+AFTER THE EVENT
+
+Disable hardware output, stop the Deck Bridge receiver if in use and save your
+project. Close Ascer after outputs are disabled.

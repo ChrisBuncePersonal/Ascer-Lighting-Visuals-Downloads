@@ -1,0 +1,34 @@
+ASCER DECK BRIDGE WINDOWS SETUP
+Applies to Ascer Deck Bridge 0.1.8 for Windows x64
+
+AT THE VENUE COMPUTER
+
+1. Put the venue computer and DJ laptop on the same private network. Use a
+   wired connection where possible.
+2. In Ascer, open Setup > Guest DJ Deck Bridge. Use TCP port 45100 or the
+   port assigned by the venue. Click Start receiver.
+3. Give the DJ the venue computer's LAN address, receiver port and six-digit
+   pairing code. Share the code privately with the visiting DJ.
+
+ON THE DJ LAPTOP
+
+1. Download Ascer-Deck-Bridge-0.1.8-windows-x64.zip from the release's Assets
+   section and extract the entire archive. Keep the Data folder with the app
+   for portable venue settings.
+2. Run Launch Ascer Deck Bridge.cmd. Ascer.DeckBridge.exe can also be opened
+   directly. The portable build includes its .NET runtime.
+3. Open the DJ software. For Rekordbox on Windows, use the SoundSwitch
+   third-party lighting linkage when available. For Serato, check the
+   SoundSwitch device under Setup > Expansion Packs > External Control.
+4. Enter the venue address, port and pairing code. Select Connect to venue.
+   If Windows Firewall prompts, allow access on the venue's private network.
+5. Play a track. Check that Deck Bridge shows track or master state and that
+   the venue computer's Perform screen updates. Keep Deck Bridge running.
+
+IF PAIRING FAILS
+
+Confirm that the venue receiver is running, the address belongs to the wired
+network, both ports match and the pairing code is current. Guest Wi-Fi can
+isolate clients. Try the venue's private wired network and allow the bridge
+through the firewall for that network. If deck data is unavailable, the venue
+can use its configured audio input for the show.

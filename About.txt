@@ -1,4 +1,0 @@
-Ascer Lighting & Visuals
-
-Installer and Deck Bridge downloads are available under Releases when published.
-Each package includes its licence and third-party notices.

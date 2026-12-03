@@ -1,0 +1,47 @@
+ASCER WINDOWS SETUP
+Applies to Ascer Lighting & Visuals 0.1.8 for Windows x64
+
+INSTALL AND OPEN
+
+1. From Releases, download Ascer-Setup-0.1.8-win-x64.msi under Assets.
+2. Run the MSI. Follow the installer prompts to review the licence and choose
+   the destination folder. Open Ascer from the Windows Start menu.
+3. Open Setup. Enable lighting, video or both for the installed system. Start
+   with hardware output disabled while you choose an input and patch fixtures.
+
+CHOOSE A TIMING SOURCE
+
+  Pro DJ Link. Connect the PC and compatible decks to the same wired network.
+  Under Setup > Standalone players select the wired adapter and click
+  Connect Pro DJ Link. Check the deck cards in Perform while a track plays.
+
+  Rekordbox on this PC. In Rekordbox Performance mode, open Preferences >
+  Lighting and enable the SoundSwitch option under Third-party Application
+  Linkage if it is available in your setup. In Ascer, use Setup > Rekordbox
+  Performance > Connect Rekordbox. Play an analysed track and confirm that
+  Perform shows live deck state.
+
+  DJ software on another PC. Follow DECK-BRIDGE-SETUP.txt to pair the optional
+  Deck Bridge and confirm the venue is receiving track and timing state.
+
+  Live audio. Select a clean mixer or interface input under Setup > Audio
+  alignment. Enable listening for that input in Perform and confirm the
+  waveform or level responds without clipping. Audio timing can drive the
+  show when deck timing is unavailable. System output capture is optional
+  where the input picker offers it.
+
+TEST LIGHTING OUTPUT
+
+1. In Lighting > Fixtures + groups, add the exact fixture model and DMX mode.
+   Match the start address on the device and the patch.
+2. In Setup > Lighting output, select the USB DMX protocol that matches the
+   interface, or configure Art-Net with the node's address and universe.
+3. Check the rig in the preview. Enable hardware output, then check one
+   fixture at low intensity before running the full lighting show.
+4. Save the project after testing. See OPERATOR-GUIDE.txt for event operation.
+
+UPDATES AND REMOVAL
+
+Download this Windows preview from the Releases page. Use Setup > Application
+updates to manage automatic checks for stable versions or to run Check now.
+Close Ascer before Windows Settings > Apps > Installed apps > Ascer > Uninstall.
