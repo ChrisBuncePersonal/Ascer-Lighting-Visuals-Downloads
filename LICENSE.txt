@@ -1,0 +1,18 @@
+Ascer Lighting & Visuals and Ascer Deck Bridge
+Proprietary software. All rights reserved by the copyright holder.
+
+Use of the software requires the copyright holder's permission. An authorised
+software licence permits installation and operation for the licensee's own
+lighting and visual work within the scope of that licence. Ownership of the
+software and its proprietary components remains with their copyright holder.
+
+Separate written permission is required to redistribute, resell, sublicense,
+embed or repackage the software, or to copy, extract or reuse its proprietary
+implementation in another product or service. This applies to the proprietary
+code, algorithms as implemented, and related materials. Any permission required
+for integration or technology licensing must be agreed with the copyright holder.
+
+These terms apply to the extent allowed by applicable law and preserve rights
+that cannot lawfully be restricted. Third-party components remain available
+under their own licence terms and notices. Nothing in this notice restricts the
+rights those licences grant for those components.
