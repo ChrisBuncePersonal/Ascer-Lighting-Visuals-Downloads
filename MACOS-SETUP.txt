@@ -1,9 +1,9 @@
 ASCER MAC SETUP
-Applies to Ascer Lighting & Visuals and Deck Bridge 0.1.8
+Applies to Ascer Lighting & Visuals and Deck Bridge 0.1.10
 
 INSTALL ASCER ON AN INTEL MAC
 
-1. Open the 0.1.8 release and download Ascer-0.1.8-mac-x64.dmg from Assets.
+1. Open the 0.1.10 release and download Ascer-0.1.10-mac-x64.dmg from Assets.
 2. Open the disk image and drag Ascer.app to Applications. Eject the image
    and open the installed copy of Ascer.
 3. In Setup, choose lighting, video or both. Select the input for the show
@@ -24,7 +24,7 @@ the macOS recording permission prompt for that input.
 PAIR PORTABLE DECK BRIDGE ON A MAC
 
 1. On the DJ Mac, open Apple menu > About This Mac. Download the arm64 ZIP
-   for Apple silicon, or the x64 ZIP for Intel, from the 0.1.8 release.
+   for Apple silicon, or the x64 ZIP for Intel, from the 0.1.10 release.
 2. Extract the whole ZIP. Open Ascer Deck Bridge.app in the extracted folder.
    Keep Ascer Deck Bridge Data alongside the app for portable venue settings.
 3. Put the DJ Mac and venue computer on the same private network. On the
@@ -37,8 +37,8 @@ PAIR PORTABLE DECK BRIDGE ON A MAC
 
 UPDATES AND REMOVAL
 
-Download prerelease packages from Releases. For stable builds, manage
-update checks under Setup > Application updates. To remove Ascer, quit it
+Download installers from Releases. Manage app and lighting model update
+checks under Setup > Application updates. To remove Ascer, quit it
 and move Ascer.app to the Trash. Keep a separate copy of your saved .ascer
 projects. To remove portable Deck Bridge, quit it and remove its extracted
 folder after backing up any portable venue settings you want to keep.
