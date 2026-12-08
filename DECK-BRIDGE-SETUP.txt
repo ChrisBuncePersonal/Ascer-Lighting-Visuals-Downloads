@@ -1,5 +1,5 @@
 ASCER DECK BRIDGE WINDOWS SETUP
-Applies to Ascer Deck Bridge 0.1.8 for Windows x64
+Applies to Ascer Deck Bridge 0.1.10 for Windows x64
 
 AT THE VENUE COMPUTER
 
@@ -12,7 +12,7 @@ AT THE VENUE COMPUTER
 
 ON THE DJ LAPTOP
 
-1. Download Ascer-Deck-Bridge-0.1.8-windows-x64.zip from the release's Assets
+1. Download Ascer-Deck-Bridge-0.1.10-windows-x64.zip from the release's Assets
    section and extract the entire archive. Keep the Data folder with the app
    for portable venue settings.
 2. Run Launch Ascer Deck Bridge.cmd. Ascer.DeckBridge.exe can also be opened
