@@ -1,9 +1,9 @@
 ASCER WINDOWS SETUP
-Applies to Ascer Lighting & Visuals 0.1.8 for Windows x64
+Applies to Ascer Lighting & Visuals 0.1.10 for Windows x64
 
 INSTALL AND OPEN
 
-1. From Releases, download Ascer-Setup-0.1.8-win-x64.msi under Assets.
+1. From Releases, download Ascer-Setup-0.1.10-win-x64.msi under Assets.
 2. Run the MSI. Follow the installer prompts to review the licence and choose
    the destination folder. Open Ascer from the Windows Start menu.
 3. Open Setup. Enable lighting, video or both for the installed system. Start
@@ -45,3 +45,10 @@ UPDATES AND REMOVAL
 Download this Windows preview from the Releases page. Use Setup > Application
 updates to manage automatic checks for stable versions or to run Check now.
 Close Ascer before Windows Settings > Apps > Installed apps > Ascer > Uninstall.
+
+TEST LIGHTING MODEL UPDATES
+
+Open Setup > Application updates and choose Check now. The Lighting model
+line shows the active version. With automatic updates enabled, Ascer also
+checks for new signed models when it opens. A new model refreshes generated
+looks and preserves custom or edited looks.
