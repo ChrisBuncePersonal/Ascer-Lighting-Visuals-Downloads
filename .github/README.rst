@@ -5,6 +5,8 @@ Ascer runs automated DMX lighting and video for DJ sets, venues and mobile rigs.
 
 `Read the GitHub Wiki <https://github.com/ChrisBuncePersonal/Ascer-Lighting-Visuals-Downloads/wiki>`__ for the same guide in the Wiki tab.
 
+`Open the illustrated user guide <https://ascerstudio.com/ascer-lighting-user-guide>`__ for numbered controls, fixture aiming and a side-by-side Deck Bridge setup.
+
 .. contents:: On this page
    :local:
    :depth: 1
@@ -81,7 +83,7 @@ In **Lighting → Venue room**, set the room dimensions, position the fixtures a
 Generate and edit looks
 ~~~~~~~~~~~~~~~~~~~~~~~
 
-1. In **Lighting → Venue presets**, choose **Build venue presets** after patching the venue. Select a song phrase, then a family and a variant. Click **Play** in the preview to watch the look.
+1. In **Lighting → Venue presets**, choose **Build presets** after patching the venue. Select a song phrase, then a family and a variant. Click **Play** in the preview to watch the look.
 2. Use **Edit family** to change the style or movement. Use the variant editor to adjust the palette. **+ Family** and **+ Variant** add your own options. **Manual scenes** is where you create, edit, duplicate or preview an operator-selected scene.
 3. Save the project when the looks are ready. If you manually choose **Rebuild presets**, read the confirmation before proceeding. That action can replace preset edits.
 

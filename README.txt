@@ -19,8 +19,10 @@ Windows: Run the MSI and open Ascer from the Start menu.
 Mac: Open the DMG, copy Ascer.app to Applications and open the installed app.
 Deck Bridge: Extract the entire ZIP and open the bundled launcher or app.
 
-The full user interface guide, with screenshots and instructions for each
-workspace, is in the rendered README and Wiki.
+The illustrated user guide shows the controls to use for each step.
+https://ascerstudio.com/ascer-lighting-user-guide
+
+The text guide is in the rendered README and Wiki.
 
 https://github.com/ChrisBuncePersonal/Ascer-Lighting-Visuals-Downloads
 https://github.com/ChrisBuncePersonal/Ascer-Lighting-Visuals-Downloads/wiki
