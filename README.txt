@@ -1,37 +1,34 @@
 ASCER LIGHTING & VISUALS
 
 Ascer runs automated DMX lighting and video for DJ sets, venues and mobile
-rigs. Patch the fixtures once, save the room as a project, then let the show
-follow compatible DJ decks, DJ software or live audio. Run lighting, video or
-both on the venue computer.
+rigs. Save the fixture patch and room as a show project, then follow
+compatible DJ decks, DJ software or live audio.
 
-DOWNLOAD 0.1.10
+DOWNLOAD THE LATEST RELEASE
 
-Open the public 0.1.10 release
-  https://github.com/ChrisBuncePersonal/Ascer-Lighting-Visuals-Downloads/releases/tag/v0.1.10
+https://github.com/ChrisBuncePersonal/Ascer-Lighting-Visuals-Downloads/releases/latest
 
-Find signed and notarised Mac packages and the Windows downloads.
+Open Assets. Choose the Windows x64 MSI or the Intel Mac DMG for the
+computer running the show. Download the optional Deck Bridge ZIP for
+Windows x64, Intel Mac or Apple silicon when a separate DJ laptop
+needs to send timing to the venue computer.
 
-Main app for the computer running the show
+INSTALL AND OPEN
 
-* Windows x64 installer (.msi)
-  https://github.com/ChrisBuncePersonal/Ascer-Lighting-Visuals-Downloads/releases/download/v0.1.10/Ascer-Setup-0.1.10-win-x64.msi
-* Intel Mac installer (.dmg)
-  https://github.com/ChrisBuncePersonal/Ascer-Lighting-Visuals-Downloads/releases/download/v0.1.10/Ascer-0.1.10-mac-x64.dmg
+Windows: Run the MSI and open Ascer from the Start menu.
+Mac: Open the DMG, copy Ascer.app to Applications and open the installed app.
+Deck Bridge: Extract the entire ZIP and open the bundled launcher or app.
 
-Optional Deck Bridge for a separate DJ laptop
+The full user interface guide, with screenshots and instructions for each
+workspace, is in the rendered README and Wiki.
 
-* Windows x64 Deck Bridge (.zip)
-  https://github.com/ChrisBuncePersonal/Ascer-Lighting-Visuals-Downloads/releases/download/v0.1.10/Ascer-Deck-Bridge-0.1.10-windows-x64.zip
-* Intel Mac Deck Bridge (.zip)
-  https://github.com/ChrisBuncePersonal/Ascer-Lighting-Visuals-Downloads/releases/download/v0.1.10/Ascer-Deck-Bridge-0.1.10-mac-x64.zip
-* Apple silicon Deck Bridge (.zip)
-  https://github.com/ChrisBuncePersonal/Ascer-Lighting-Visuals-Downloads/releases/download/v0.1.10/Ascer-Deck-Bridge-0.1.10-mac-arm64.zip
+https://github.com/ChrisBuncePersonal/Ascer-Lighting-Visuals-Downloads
+https://github.com/ChrisBuncePersonal/Ascer-Lighting-Visuals-Downloads/wiki
 
 In Setup > Application updates you can switch automatic checks on or off,
-check manually, and choose when to install an app update. Signed lighting
-models update independently. They refresh generated chases and sequences
-while preserving custom or edited looks.
+check manually and choose when to install an app update. Signed lighting
+models update independently and refresh generated looks while preserving
+custom or edited looks.
 
 PERFORM
 
@@ -72,7 +69,7 @@ during a quieter section and use a more energetic chase in the chorus.
 Screenshot - A multi-effect bar in the 3D visualiser. The beams shown are a software preview.
   https://github.com/ChrisBuncePersonal/Ascer-Lighting-Visuals-Downloads/blob/main/screenshots/fixture-preview.png
 
-The 0.1.10 release supports one DMX universe (512 channels). Choose an
+Ascer supports one DMX universe (512 channels). Choose an
 Art-Net node, a compatible USB DMX Pro or Open DMX interface, or the
 DDJ-FLX10 rear DMX output on macOS. Match fixture modes and addresses, test
 output on the actual rig, and confirm blackout before the event. Use laser
